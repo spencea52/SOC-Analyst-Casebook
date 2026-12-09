@@ -1,2 +1,4 @@
 # SOC-Analyst-Casebook
-Final Milestone/project for hocking college 
+
+
+Final milestone project for CCNA Security 
