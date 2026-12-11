@@ -1,45 +1,75 @@
+ # Analysis 2 — Cisco Network Security and Configuration
+
+# Investigation Question
+
+How do network configurations and security controls help protect a network from unauthorized access?
 
 
-# 1. Investigation Question
+## Evidence Reviewed
 
-How do network configuration and security controls help protect a network and reduce the risk of unauthorized activity?
+- CIS-01: Cisco NetAcad course materials.
+- CIS-02: Completed Packet Tracer activities.
+
+# How I Investigated
+
+I reviewed Cisco coursework and Packet Tracer activities to learn more about network security.
+
+**focused on:**
+
+1. Learning what different network devices do.
+
+2. Understanding how network configurations work.
+3. Learning how security settings help protect a network.
+
+4. Understanding how incorrect settings can cause problems.
+
+5. Finding ways to check whether a network is set up correctly.
+
+# What I Learned
+
+Cisco NetAcad helped me understand how networks work and how different devices communicate.
+I also learned that incorrect network settings can create security problems. 
+
+#  Other Possible Explanations
+
+A network setting that looks unusual might be:
+
+- A normal setting required for the activity.
+
+-  setting used for testing.
+
+-  choice made by the network administrator.
+  
+- configuration mistake that needs to be fixed.
 
 
 
 
-# 2. Investigation Scope
+# 5. Incident Response Workflow
 
-This analysis focuses on Cisco NetaCad which includes Packet Tracer activities and course reading materials.
+# Incident Response Method
 
+ I chose to use the NIST incident response process.
 
+I chose this method because it gives analysts a clear way to handle security problems. It also explains why documenting evidence and following approval rules are important.
 
+# Steps in the Process
 
-# 3. Evidence Reviewed
-
-| Evidence ID | Evidence Source | Purpose |
+| Step | What Happens | What Gets Recorded |
 |---|---|---|
-| CIS-01 | Cisco NetAcad course materials | Understand networking and security concepts |
-| CIS-02 | Completed Cisco Packet Tracer activities | Review network configuration concepts |
-| CIS-03 | Packet Tracer screenshots or saved lab files, if available | Support specific observations |
+| Detection | Look for alerts or unusual activity. | Alert details and timestamps. |
+| Analysis | Review the evidence and figure out what might be happening. | Findings and evidence IDs. |
+| Eradication and Recovery | Remove the problem and help return systems to normal after approval. | Actions taken and recovery information. |
+| Post-Incident Activity | Review what happened and what could be improved. | Final report and lessons learned. |
+
+# Important Rules
+
+- Always have evidence to support your findings.
+- Do not assume something is an attack.
+- Keep track of important dates and times.
+- Explain what you found and what you still do not know.
+- Get approval before making important system changes.
+- Make sure another analyst can understand your notes.
 
 
-# 4. Analysis Method
 
-The review uses the following process:
-
-    Review Cisco course material related to network security.
-
-    Examine the network configuration concepts covered in completed Packet Tracer activities.
-
-    Identify the purpose of network devices and security controls.
-
-    Consider how incorrect configurations could affect network security.
-
-    Identify additional checks that would help verify whether a network is configured securely.
-
-
-**Final Conclusion:**
-
-Cisco coursework provides a foundation for understanding network configurations and security controls. This knowledge helps analysts recognize unexpected network behavior, evaluate possible explanations, and recommend additional checks.
-
-    
