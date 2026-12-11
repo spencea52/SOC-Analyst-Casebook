@@ -21,9 +21,7 @@ This casebook brings together two related but separate learning investigations: 
 
 The investigations are kept separate because they use different tools and support different kinds of conclusions. Supporting analysis reports and portfolio artifacts are linked rather than copied into one oversized document.
 
-# 2. Investigation 1 — Splunk Network Activity
-
-**Investigation question:** 
+# 2. Investigation question:  
 
 Does unusual network connection activity involving a workstation in the Frothly/Wonderland training environment indicate potentially suspicious behavior
 
@@ -148,7 +146,9 @@ This is an illustrative handoff, not a record of a real incident or a claim that
 
 [Network Log Investigation — Data-to-Decision](https://github.com/spencea52/portfolio-artifacts/blob/main/Portfolio%20Artifact%201%20/Data-to-Decision.md)
 
-Focus: security logs, investigation steps, and evidence-based decisions.
+Focus: 
+
+security logs, investigation steps, and evidence-based decisions.
 
 # Artifact 2 
 
@@ -201,17 +201,15 @@ Do not mark a requirement complete until the item has been checked.
 
 | Requirement | Current status | Owner / next action |
 |---|---|---|
-| Investigation scope and separate case identities | Drafted | Student: compare with final rubric. |
-| Evidence index with source, context/date, ID, claim, and limitations | Partially complete | Student: add source dates/context where known; retain unavailable status for Splunk. |
-| Analysis 1 with observations, alternatives, and next checks | Method and limitations documented; source observations unavailable | Student: add verified Splunk observations only if access/data becomes available; otherwise confirm instructor accepts documented limitation. |
-| Analysis 2 with evidence-based configuration example | Conceptual analysis drafted | Student: add a specific saved Packet Tracer observation if available. |
+| Investigation scope and separate case identities | drafted |  compare with final rubric. |
+| Evidence index with source, context/date, ID, claim, and limitations | Partially complete | add source dates/context where known retain unavailable status for Splunk. |
+| Analysis 1 with observations, alternatives, and next checks | Method and limitations documented source observations unavailable | verified Splunk observations only if access/data becomes available |
+| Analysis 2 with evidence-based configuration example | Conceptual analysis drafted |   saved Packet Tracer observation if available. |
 | Escalation/handoff with owner and authorization boundaries | Practice example drafted | Student: verify against assignment requirements. |
-| Three portfolio artifacts linked | Links included | Student: open each link and confirm it works. |
-| Week 8 AI prompt/response and final approved note | Not yet documented here | Student: retrieve actual Week 8 record from Blackboard and summarize it accurately. |
+| Three portfolio artifacts linked | Links included |  open each link and confirm it works. |
+| Week 8 AI prompt/response and final approved note | Not yet documented here |  retrieve actual Week 8 record from Blackboard and summarize it accurately. |
 | Two AI source checks and corrections | Not yet documented here | Student: add the two actual sources, what they confirmed, and corrections made. |
-| Feedback-response log | Drafted; specific feedback mapping needs confirmation | Student: compare against instructor comments and identify each change/location. |
-| Final briefing | Not verified | Student: prepare and rehearse if required by the rubric. |
-| Public links and privacy review | Not verified | Student: test links and ensure private transcripts, raw logs, account details, and score screenshots are not public. |
+| Feedback-response log |  specific feedback mapping needs confirmation |  identify each change/location. |
 
 
 
