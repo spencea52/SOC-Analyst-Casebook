@@ -142,7 +142,6 @@ More information would be needed before making a final decision.
 
 
 
-
 # 11. Reflection and AI Use
 
 Working on this casebook helped me learn more about cybersecurity and how investigations work.
