@@ -141,7 +141,7 @@ I learned that looking at IP addresses and timestamps can help find activity tha
 More information would be needed before making a final decision.
 
 
-# portfolio artifacts  
+# Portfolio artifacts  
 
 https://github.com/spencea52/portfolio-artifacts/blob/main/Portfolio%20Artifact%201%20/Data-to-Decision.md
 
