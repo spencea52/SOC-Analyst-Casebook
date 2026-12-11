@@ -12,24 +12,14 @@ Does unusual network connection activity involving a workstation indicate potent
 
 ## 2. Investigation Scope
 
-This analysis focuses on network connection activity in the Frothly/Wonderland  environment
-
-
-# Evidence Reviewed 
-
-| Evidence ID | Evidence Source | Status |
-|---|---|---|
-
-
+  focuses on network connection activity in the Frothly/Wonderland  environment
 
 
 # 4. Analysis Method
 
-
 A worker at SOC should be review network connection records, identify the source and destination of connections 
 
 DNS records could also help determine which domain names were requested by the workstation or lab 
-
 
 
 # Analyst Conclusion
@@ -37,14 +27,6 @@ DNS records could also help determine which domain names were requested by the w
 The investigation identifies unusual network connection activity as a behavior that would require further review. However, the available information does not establish that malicious activity occurred.
 
 Additional evidence is required before making a final determination.
-
-**Recommended receiving role:** 
-
-Senior SOC analyst.
-
-**Decision authority:** 
-
-Authorized security manager.
 
 
 
