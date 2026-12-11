@@ -1,16 +1,24 @@
 # Updated Investigation scope: 
  
-**Investigation question:**
+Course: CYBR-2102 Cyber Operations
 
-Do the assigned network records show evidence of unusual connection activity involving the identified Frothly/Wonderland host during the selected investigation time window?
-
-
-**Behavior being investigated:**
-
-I will examine network connection activity, including source and destination IP addresses, timestamps, connection frequency, and unexpected communication patterns.
+Semester: Autumn 2026
 
 
+The purpose of this casebook is to demonstrate my understanding of security monitoring, evidence collection, investigation methods, incident response, and analyst communication.
 
-**Evidence used:**
 
-I will use the assigned training evidence, including available network logs, DNS records, authentication records, firewall records, and endpoint records.
+**2. Investigation Scope**
+
+Investigation Question: 
+
+Does unusual network connection activity involving a workstation in the Frothly/Wonderland training environment indicate suspicious behavior, or could it be explained by normal network activity?
+
+
+
+
+**Purpose**
+
+
+
+
