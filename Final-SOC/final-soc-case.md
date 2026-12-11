@@ -73,10 +73,10 @@ The analysis is based on coursework and simulated practice. It does not claim th
 
 | Evidence ID | Source or material | Investigation | Relevant claim or purpose | Availability and limitation |
 |---|---|---|---|---|
-| SPL-01 | frothly/wonderland network events in Splunk | Splunk | Would support review of network connections | Not available for direct review no event observations are claimed. |
-| SPL-02 | source/destination IP and connection details | Splunk | Would help identify communicating hosts and services | Not collected or verified because Splunk access was unavailable. |
-| CIS-01 | cisco NetAcad coursework | Cisco | Supports general understanding of network devices and security concepts | Course material is conceptual and does not prove live network security. |
-| CIS-02 | packet tracer activities | Cisco |  learning about simulated network configurations | Simulation evidence applies to the lab environment, not a production network. |
+| SPL-01 | frothly/wonderland network events in Splunk | Splunk | Would support review of network connections |
+| SPL-02 | source/destination IP and connection details | Splunk | Would help identify communicating hosts and services |
+| CIS-01 | cisco NetAcad coursework | Cisco | Supports general understanding of network devices and security concepts |
+| CIS-02 | packet tracer activities | Cisco |  learning about simulated network configurations | 
 
 
 # 5. Investigation Findings
