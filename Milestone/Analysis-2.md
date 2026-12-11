@@ -5,7 +5,7 @@
 How do network configurations and security controls help protect a network from unauthorized access?
 
 
-## Evidence Reviewed
+# Evidence Reviewed
 
 - CIS-01: Cisco NetAcad course materials.
 - CIS-02: Completed Packet Tracer activities.
@@ -19,6 +19,7 @@ I reviewed Cisco coursework and Packet Tracer activities to learn more about net
 1. Learning what different network devices do.
 
 2. Understanding how network configurations work.
+
 3. Learning how security settings help protect a network.
 
 4. Understanding how incorrect settings can cause problems.
