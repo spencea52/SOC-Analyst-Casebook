@@ -24,11 +24,13 @@ This casebook includes two different investigations. The first one focuses on re
 
 These are training activities. They are not real-world security incidents.
 
-# Investigation 1: Frothly/Wonderland: Splunk
 
 **Investigation Question:**
 
 Do the network logs show any unusual activity that could indicate a cybersecurity threat?
+
+
+
 
 # What I Am Investigating
 
@@ -45,6 +47,30 @@ I will look at:
 - Source and destination addresses.
 
 - Activity that might need more investigation.
+
+
+
+
+# 2. Evidence Index
+
+This evidence index identifies the sources used in the Splunk and Cisco investigations. It explains what each source helps establish, what its limitations are, and where the supporting material is stored.
+
+| Evidence ID | Source Activity | Collection/Context Date | Evidence Type | Relevant Claim | Limitations | Location |
+|---|---|---|---|---|---|---|
+| SPL-01 | Splunk Frothly/Wonderland simulation | Original collection date not recorded; reviewed December 11, 2026 | Network logs | Network logs can help identify and review recorded network activity. | Logs alone do not prove that malicious activity occurred. 
+| SPL-02 | Splunk Frothly/Wonderland simulation | Original collection date not recorded;  December 10th, 2026 | IP address information | IP address information can help identify communication between systems. | An unfamiliar IP address is not automatically malicious.  | Screenshots retained privately in Blackboard; summary available in this public casebook. |
+| CIS-01 | Cisco NetAcad coursework |  December 9th, 2026 | Network security depends partly on proper device configurations and security controls. 
+# Evidence Handling and Limitations
+
+The Splunk and Cisco investigations are separate training activities. Splunk evidence relates to reviewing network activity, while Cisco evidence relates to network configurations and security controls.
+
+Private screenshots and supporting records are retained in Blackboard. This public casebook contains summaries rather than raw logs, account information, or private course screenshots.
+
+Dates are identified as unrecorded when the original collection date was unavailable. The review date is provided for context and should not be mistaken for the original collection date.
+
+All conclusions are limited to the evidence available. An unfamiliar IP address, network setting, or recorded event should not automatically be treated as proof of a security incident.
+
+
 
 # What Is Not Included
 
