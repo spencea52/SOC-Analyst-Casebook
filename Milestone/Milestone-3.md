@@ -177,3 +177,9 @@ https://github.com/spencea52/portfolio-artifacts/blob/main/Portfolio%20Artifact%
 
 https://github.com/spencea52/portfolio-artifacts/blob/main/Professionalism%204%20/Evidence-Based-Analyst%20Handoff.md
 
+
+
+
+# Analysis 
+
+https://github.com/spencea52/SOC-Analyst-Casebook/blob/main/Milestone/Analysis-1.md
