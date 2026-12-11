@@ -1,4 +1,4 @@
-# SOC Analyst Casebook — Milestone 3
+# SOC Analyst Casebook Milestone 3
 
  **Spencer Ashby** 
 
@@ -109,20 +109,21 @@ This investigation will stay separate from my Splunk investigation.
 ---
 
 
-# 3. Analysis 1 — Splunk Network Log Investigation
+# 3. Analysis 1  Splunk Network Log Investigation
 
-# Investigation Question
-
+**Investigation Question**
 Do the network logs show any unusual activity that could indicate a cybersecurity threat?
 
-#  Environment
+**Environment**
 
 Frothly/Wonderland.
 
-# Evidence Reviewed
+**Evidence Reviewed**
 
 - SPL-01: Network logs from Splunk.
+
 - SPL-02: IP address information.
+
 - SPL-03: Timestamp information.
 
 # How it was investigated:
