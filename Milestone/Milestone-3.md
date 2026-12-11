@@ -132,6 +132,9 @@ However, not every unusual connection is dangerous.
 
 For example, an unfamiliar IP address could belong to a normal service or an approved connection. More information is needed before deciding whether it is a threat.
 
+
+
+
 # Conclusion
 
 This investigation helped me understand how Splunk can be used to review network activity.
@@ -140,14 +143,6 @@ I learned that looking at IP addresses and timestamps can help find activity tha
 
 More information would be needed before making a final decision.
 
-
-# Portfolio artifacts  
-
-https://github.com/spencea52/portfolio-artifacts/blob/main/Portfolio%20Artifact%201%20/Data-to-Decision.md
-
-https://github.com/spencea52/portfolio-artifacts/blob/main/Portfolio%20Artifact%203/Incident-Triage-Escalation.md
-
-https://github.com/spencea52/portfolio-artifacts/blob/main/Professionalism%204%20/Evidence-Based-Analyst%20Handoff.md
 
 # 11. Reflection and AI Use
 
@@ -159,4 +154,11 @@ Using AI I only asked it for questions that I had or helping me understand what 
 
 
 
+# Portfolio artifacts  
+
+https://github.com/spencea52/portfolio-artifacts/blob/main/Portfolio%20Artifact%201%20/Data-to-Decision.md
+
+https://github.com/spencea52/portfolio-artifacts/blob/main/Portfolio%20Artifact%203/Incident-Triage-Escalation.md
+
+https://github.com/spencea52/portfolio-artifacts/blob/main/Professionalism%204%20/Evidence-Based-Analyst%20Handoff.md
 
