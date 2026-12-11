@@ -58,14 +58,12 @@ This evidence index identifies the sources used in the Splunk and Cisco investig
 | Evidence ID | Source Activity | Collection/Context Date | Evidence Type | Relevant Claim | Limitations | Location |
 |---|---|---|---|---|---|---|
 | SPL-01 | Splunk Frothly/Wonderland simulation |   December 11, 2026 | Network logs | Network logs can help identify and review recorded network activity. | Logs alone do not prove that malicious activity occurred. 
-| SPL-02 | Splunk Frothly/Wonderland simulation | December 10th, 2026 | IP address information | IP address information can help identify communication between systems. | An unfamiliar IP address is not automatically malicious.  | Screenshots retained privately in Blackboard; summary available in this public casebook. |
+| SPL-02 | Splunk Frothly/Wonderland simulation | December 10th, 2026 | IP address information | IP address information can help identify communication between systems. | An unfamiliar IP address is not automatically malicious.  
 | CIS-01 | Cisco NetAcad coursework |  December 9th, 2026 | Network security depends partly on proper device configurations and security controls. 
 
 # Evidence Handling and Limitations
 
 The Splunk and Cisco investigations are separate training activities. Splunk evidence relates to reviewing network activity, while Cisco evidence relates to network configurations and security controls.
-
-Private screenshots and supporting records are retained in Blackboard. This public casebook contains summaries rather than raw logs, account information, or private course screenshots.
 
 Dates are identified as unrecorded when the original collection date was unavailable. The review date is provided for context and should not be mistaken for the original collection date.
 
