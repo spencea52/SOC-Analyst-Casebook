@@ -151,6 +151,36 @@ However, not every unusual connection is dangerous.
 For example, an unfamiliar IP address could belong to a normal service or an approved connection. More information is needed before deciding whether it is a threat.
 
 
+# Feedback-Response Log
+
+This section documents the revisions made to improve the SOC Analyst Casebook based on milestone feedback and review of the assignment requirements.
+
+| Area Reviewed | Revision Made | Location in Casebook |
+|---|---|---|
+| Investigation scope | Clarified that the Splunk and Cisco activities are separate training investigations. | Investigation Overview and Scope |
+| Evidence documentation | Added an evidence index to identify sources, dates, evidence types, limitations, and evidence locations. | Evidence Index |
+| Evidence limitations | Clarified that unfamiliar IP addresses and network activity do not automatically prove malicious activity. | Evidence Handling and Limitations |
+| Splunk analysis | Organized the Splunk investigation around network logs, IP addresses, timestamps, and the need for additional verification. | Analysis 1 |
+| Cisco analysis | Kept the Cisco NetAcad and Packet Tracer investigation separate from the Splunk investigation. | Analysis 2 |
+| Portfolio artifacts | Added links to three supporting portfolio artifacts. | Portfolio Artifacts |
+| Analysis documentation | Added direct links to the separate Analysis 1 and Analysis 2 files so the investigations can be reviewed. | Analysis Links |
+
+
+
+# Remaining Revisions
+
+The following items still need to be completed or verified before final submission:
+
+- Repair and complete all evidence index rows, including SPL-03 and the supporting Cisco evidence.
+- Verify that both analysis files include observations, claims, alternative explanations, and next checks.
+- Add an escalation and handoff example with an owner and authorization boundaries.
+- Complete the separate Week 8 AI handoff record with two source checks and the final analyst-approved note.
+- Complete the final checklist with remaining corrections, responsible owner, and completion dates.
+
+These revisions are intended to make the casebook easier to review, improve evidence documentation, and distinguish confirmed observations from assumptions.
+
+
+
 # Conclusion
 
 This investigation helped me understand how Splunk can be used to review network activity.
@@ -167,6 +197,8 @@ Working on this casebook helped me learn more about cybersecurity and how invest
 During my Splunk activities, I learned how network logs can help identify unusual activity. I also learned that checking IP addresses and timestamps can help an analyst understand what is happening on a network.
 
 Using AI I only asked it for questions that I had or helping me understand what needs to be done and creating a checklist as well as a guide to help me through the project. 
+
+
 
 
 # Portfolio artifacts  
