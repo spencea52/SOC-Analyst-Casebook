@@ -1,204 +1,219 @@
 # Final SOC Analyst Casebook
 
+
 **Course:** 
 
-Cisco CCNA Security 
+Cisco CCNA Security  
 
 **Semester:** 
 
 Autumn 2026  
 
-**Project:**
+**Project:** 
+
 SOC Analyst Casebook
 
 ---
 
-# 1. Investigation Scope
+# 1. Project Overview
 
-# Investigation 1:
+This casebook brings together two related but separate learning investigations: a planned review of network activity in Splunk and a Cisco network security/configuration review using NetAcad and Packet Tracer.
 
-Splunk Network Activity
+The investigations are kept separate because they use different tools and support different kinds of conclusions. Supporting analysis reports and portfolio artifacts are linked rather than copied into one oversized document.
 
-**Investigation Question:**
+# 2. Investigation 1 — Splunk Network Activity
 
-Does unusual network connection activity involving a workstation in the Frothly/Wonderland training environment indicate suspicious behavior, or could it be explained by normal network activity?
+**Investigation question:** 
+
+Does unusual network connection activity involving a workstation in the Frothly/Wonderland training environment indicate potentially suspicious behavior
+
+Or could it be explained by normal network operations?
 
 **Tool:** 
 
 Splunk
 
-**Purpose:**
+**Purpose:** 
 
-Review network activity, examine IP addresses and timestamps, consider possible explanations, and identify what additional evidence would be needed.
+Review network events, source and destination information, timestamps, and related DNS context where available.
+
+**Evidence status:** 
+
+Splunk access was unavailable for direct event review during this submission. No specific IP address, connection, timestamp,  dns request is presented as an observed fact. 
+
+The analysis documents the review method, evidence needed, limitations, and next checks.
 
 **Supporting analysis:**
 
-[Analysis 1 – Splunk Network Log Investigation](https://github.com/spencea52/SOC-Analyst-Casebook/blob/main/Milestone/Analysis-1.md)
+[Analysis 1 — Splunk Network Activity Review](https://github.com/spencea52/SOC-Analyst-Casebook/blob/main/Milestone/Analysis-1.md)
 
-## Investigation 2: Cisco Network Security
+# 3. Investigation 2 
 
-**Investigation Question:**
+Cisco Network Security
+
+**Investigation question:** 
 
 How do network configurations and security controls help protect a network from unauthorized access?
 
-**Tools:** Cisco NetAcad and Packet Tracer
+**Tools:** 
 
-**Purpose:**
+Cisco NetAcad and Packet Tracer
 
-Review networking concepts, security configurations, and how security controls help protect network communication.
+**Purpose:** 
 
-**Supporting analysis:**
+Review networking concepts, device roles, and how security configurations can help control network communication.
 
-[Analysis 2 – Cisco Network Security](https://github.com/spencea52/SOC-Analyst-Casebook/blob/main/Milestone/Analysis-2.md)
+**Evidence status:** 
 
-# 3. Evidence Index
+The analysis is based on coursework and simulated practice. It does not claim that a live production network was tested or that a specific device was misconfigured.
 
-The evidence index identifies the sources used in both investigations.
+**Supporting analysis:** 
 
-| Evidence ID | Source | Investigation | Purpose |
-|---|---|---|---|
-| SPL-01 | Splunk Frothly/Wonderland | Splunk | Review network activity |
-| SPL-02 | Splunk IP address information | Splunk | Examine network connections |
-| SPL-03 | Splunk timestamp information | Splunk | Review when activity occurred |
-| CIS-01 | Cisco NetAcad coursework | Cisco | Review network security concepts |
-| CIS-02 | Packet Tracer activities | Cisco | Review network configurations |
+[Analysis 2 — Cisco Network Security and Configuration](https://github.com/spencea52/SOC-Analyst-Casebook/blob/main/Milestone/Analysis-2.md)
 
-**Evidence limitations:** The evidence must be supported by the actual training materials and observations. Unfamiliar IP addresses or network settings do not automatically prove malicious activity.
+# 4. Evidence Index
 
-# 4. Investigation Findings
+| Evidence ID | Source or material | Investigation | Relevant claim or purpose | Availability and limitation |
+|---|---|---|---|---|
+| SPL-01 | frothly/wonderland network events in Splunk | Splunk | Would support review of network connections | Not available for direct review no event observations are claimed. |
+| SPL-02 | source/destination IP and connection details | Splunk | Would help identify communicating hosts and services | Not collected or verified because Splunk access was unavailable. |
+| CIS-01 | cisco NetAcad coursework | Cisco | Supports general understanding of network devices and security concepts | Course material is conceptual and does not prove live network security. |
+| CIS-02 | packet tracer activities | Cisco |  learning about simulated network configurations | Simulation evidence applies to the lab environment, not a production network. |
 
-# Splunk Investigation
 
-The Splunk investigation focuses on reviewing network connection activity and determining whether observations require further investigation.
+# 5. Investigation Findings
 
-The analysis considers network connections, IP addresses, timestamps, and possible alternative explanations.
+**5.1 Splunk Investigation**
 
-**Full report:** 
-[Analysis 1](https://github.com/spencea52/SOC-Analyst-Casebook/blob/main/Milestone/Analysis-1.md)
+The investigation question concerns whether network connection activity warrants further review. A sound review would examine source and destination details, timestamps, repeated patterns, DNS context, and expected lab behavior.
 
-# Cisco Investigation
-
-The Cisco investigation focuses on understanding network configurations and security controls.
-
-It examines how network devices communicate, how security settings protect systems, and how incorrect configurations could create security concerns.
+Because the Splunk events could not be accessed and verified, the finding is **inconclusive due to unavailable source evidence**. No malicious activity is confirmed, and no particular connection is identified as suspicious. The next step is to obtain the training events and complete the checks in Analysis 1.
 
 **Full report:**
 
+[Analysis 1](https://github.com/spencea52/SOC-Analyst-Casebook/blob/main/Milestone/Analysis-1.md)
+
+# 5.2 Cisco Investigation
+
+The Cisco investigation reviews how network devices and security controls can help protect communications. Coursework and Packet Tracer practice support a conceptual understanding of access controls, secure management, segmentation, and configuration review.
+
+The available material does not establish that a live network was tested or that a specific device was misconfigured. A device-specific finding would require a saved configuration or verified activity evidence.
+
+**Full report:** 
+
 [Analysis 2](https://github.com/spencea52/SOC-Analyst-Casebook/blob/main/Milestone/Analysis-2.md)
 
-# 5. Incident Response
+## 6. Incident Response Method
 
-I selected the NIST incident response process to organize how a security analyst should respond to potential incidents.
+I use the NIST incident response lifecycle as the organizing method for the casebook.
 
-The process includes:
+It provides a consistent way to prepare, review potential incidents, coordinate approved response actions, and learn from the response.
 
-1. Preparation.
+| Phase | Analyst responsibilities | Documentation |
+|---|---|---|
+| Preparation | understand system scope, procedures, contacts, and approval requirements. | scope, contacts, procedures, and authorization limits. |
+| Detection and analysis | Review available alerts or evidence, test possible explanations, and identify unknowns. | observations, timestamps, evidence IDs, alternatives, and next checks. |
+| Containment, Eradication, and recovery | Coordinate response actions with authorized personnel. | approval, action owner, actions performed, and recovery checks. |
+| Post-Incident activity | Review the response and identify improvements. | Final report, lessons learn, and follow-up tasks. |
 
-2. Detection and Analysis.
+The analyst should not make disruptive changes or claim that response actions were performed unless the actions were authorized and actually completed.
 
-3. Containment, Eradication, and Recovery.
+# 7. Escalation and Analyst Handoff Example
 
-4. Post-Incident Activity.
+**Scenario:** A training investigation produces an alert or configuration concern that the first-level analyst cannot confirm with the available evidence.
 
-Analysts should document their findings, follow authorization requirements, and avoid making changes to systems without proper approval.
+**Example handoff (practice scenario):**
 
-# 6. Escalation and Analyst Handoff
+| Handoff item | Information |
+|---|---|
+| Case status | Needs further review; not confirmed as an incident. |
+| Current owner | Initial SOC analyst until the handoff is accepted. |
+| Requested next owner | SOC lead or designated network administrator. |
+| Evidence provided | Relevant alert/event references or verified configuration records, if available. |
+| Known limitations | Missing context, unavailable logs, or incomplete configuration evidence must be stated. |
+| Recommended next step | Validate the source data, compare it with expected activity, and determine whether escalation is warranted. |
+| Approval boundary | The receiving authorized owner decides whether containment or configuration changes are approved. The analyst does not independently change systems. |
 
-A security analyst should provide a clear handoff when an investigation needs additional review.
+This is an illustrative handoff, not a record of a real incident or a claim that any response action occurred.
 
-**A handoff should identify:**
-
-- Investigation summary.
-
-- Evidence reviewed.
-
-- Important observations.
-
-- Alternative explanations.
-
-- Evidence limitations.
-
-- Recommended next steps.
-
-- Assigned owner and approval boundaries.
-
-**Supporting document:**
+**Supporting document:** 
 
 [Evidence-Based Analyst Handoff](https://github.com/spencea52/portfolio-artifacts/blob/main/Professionalism%204%20/Evidence-Based-Analyst%20Handoff.md)
 
-# 7. Portfolio Artifacts
+#8. Portfolio Artifacts
 
-The following three artifacts demonstrate additional cybersecurity skills developed during the course.
+# Artifact 1 
 
-# Artifact 1 – System Security
+**System Security**
 
-[Network Log Investigation – Data-to-Decision](https://github.com/spencea52/portfolio-artifacts/blob/main/Portfolio%20Artifact%201%20/Data-to-Decision.md)
+[Network Log Investigation — Data-to-Decision](https://github.com/spencea52/portfolio-artifacts/blob/main/Portfolio%20Artifact%201%20/Data-to-Decision.md)
 
-Focus: Security logs, Splunk searches, investigation steps, and evidence-based decisions.
+Focus: security logs, investigation steps, and evidence-based decisions.
 
-## Artifact 2 – Connection Security
+# Artifact 2 
 
-[Connection Security – Week 5 Capture Analysis](https://github.com/spencea52/portfolio-artifacts/blob/main/Portfolio%20Artifact%202/connection-security.md)
+**Connection Security**
 
-Focus: Wireshark, network traffic analysis, Telnet, SSH, and display filters.
+[Connection Security — Week 5 Capture Analysis](https://github.com/spencea52/portfolio-artifacts/blob/main/Portfolio%20Artifact%202/connection-security.md)
 
-## Artifact 3 – Organizational Security
+**Focus:**
+
+Wireshark,  network traffic analysis, 
+
+Telnet, SSH, and display filters.
+
+# Artifact 3 
+
+**Organizational Security**
 
 [Risk Management and Threat Analysis](https://github.com/spencea52/portfolio-artifacts/blob/main/Portfolio%20Artifact%203/Incident-Triage-Escalation.md)
 
-Focus: Cybersecurity risks, threat sources, quantitative risk analysis, and risk management strategies.
+Focus: 
 
-# 8. AI Handoff and Verification
+cybersecurity risks, threat sources, quantitative risk analysis, and risk management.
 
-This section documents the required Week 8 AI-assisted handoff simulation.
+# 9. Week 8 AI Handoff and Verification Record
 
-It should include:
+**Completion status: Not yet documented in this public casebook.**
 
-- The original prompt and AI response.
+The assignment requires the actual Week 8 simulation record, including:
 
-- Two source checks.
+1. The original prompt used for the AI handoff.
 
-- Corrections made after verification.
+2. The AI response.
 
-- The final analyst-approved handoff note.
+3. Two independent source checks, with source names/links and what each check confirmed.
 
-The original prompt, response, and private supporting evidence should remain in Blackboard as required by the assignment.
+4. Any corrections made after checking the response.
 
-# 9. Feedback and Revisions
+5. The final analyst-approved handoff note.
 
-This section documents improvements made after receiving instructor feedback.
 
-| Area | Improvement |
-|---|---|
-| Investigation organization | Kept Splunk and Cisco investigations separate. |
-| Evidence documentation | Added an evidence index and evidence limitations. |
-| Connection Security | Organized Artifact 2 around the Week 5 capture. |
-| Portfolio organization | Added links to the three portfolio artifacts. |
-| Analyst communication | Included a supporting handoff document. |
+# 11. Final Reflection
 
-Update this table to reflect the actual feedback and revisions you completed.
+This project helped me understand that a SOC analyst must do more than identify something that looks unusual. An analyst needs to document the source, explain what the evidence supports, consider other explanations, identify missing information, and communicate the next steps clearly.
 
-# 10. Final Reflection
+The two investigations also showed the importance of distinguishing between a simulated learning activity and evidence from a real operational environment. When a tool or dataset is unavailable, the analyst should report that limitation rather than invent results. Clear documentation and approval boundaries help another analyst continue the work responsibly.
 
-Throughout this project, I developed a better understanding of network security, security monitoring, evidence collection, and incident response.
+## 12. Final Production Checklist
 
-I learned that security analysts need to review evidence carefully, consider alternative explanations, and avoid making conclusions without sufficient information.
+Do not mark a requirement complete until the item has been checked.
 
-I also learned the importance of documenting findings and communicating information clearly to other analysts.
+| Requirement | Current status | Owner / next action |
+|---|---|---|
+| Investigation scope and separate case identities | Drafted | Student: compare with final rubric. |
+| Evidence index with source, context/date, ID, claim, and limitations | Partially complete | Student: add source dates/context where known; retain unavailable status for Splunk. |
+| Analysis 1 with observations, alternatives, and next checks | Method and limitations documented; source observations unavailable | Student: add verified Splunk observations only if access/data becomes available; otherwise confirm instructor accepts documented limitation. |
+| Analysis 2 with evidence-based configuration example | Conceptual analysis drafted | Student: add a specific saved Packet Tracer observation if available. |
+| Escalation/handoff with owner and authorization boundaries | Practice example drafted | Student: verify against assignment requirements. |
+| Three portfolio artifacts linked | Links included | Student: open each link and confirm it works. |
+| Week 8 AI prompt/response and final approved note | Not yet documented here | Student: retrieve actual Week 8 record from Blackboard and summarize it accurately. |
+| Two AI source checks and corrections | Not yet documented here | Student: add the two actual sources, what they confirmed, and corrections made. |
+| Feedback-response log | Drafted; specific feedback mapping needs confirmation | Student: compare against instructor comments and identify each change/location. |
+| Final briefing | Not verified | Student: prepare and rehearse if required by the rubric. |
+| Public links and privacy review | Not verified | Student: test links and ensure private transcripts, raw logs, account details, and score screenshots are not public. |
 
-# 11. Final Production Checklist
 
-| Requirement | Status |
-|---|---|
-| Investigation scope completed | Done |
-| Evidence index completed and verified | Done |
-| Analysis 1 completed | Done |
-| Analysis 2 completed | Done |
-| Escalation and handoff example completed | Done |
-| Three portfolio artifacts linked | Done |
-| Week 8 AI handoff record completed | Done |
-| Two AI source checks documented | Done |
-| Feedback-response log completed | Done |
-| Five-minute final briefing prepared | Done |
-| Public links tested while signed out | Done |
+
+
 
