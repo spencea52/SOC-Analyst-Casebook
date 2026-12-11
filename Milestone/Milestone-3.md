@@ -183,3 +183,5 @@ https://github.com/spencea52/portfolio-artifacts/blob/main/Professionalism%204%2
 # Analysis 
 
 https://github.com/spencea52/SOC-Analyst-Casebook/blob/main/Milestone/Analysis-1.md
+
+https://github.com/spencea52/SOC-Analyst-Casebook/blob/main/Milestone/Analysis-2.md
