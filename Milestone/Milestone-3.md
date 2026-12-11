@@ -1,15 +1,22 @@
 # SOC Analyst Casebook — Milestone 3
 
-**Student:** Spencer Ashby  
-**Course:** Cisco CCNA Security  
-**Semester:** Autumn 2026  
-**Assignment:** Milestone 3 — Revised Casebook  
+ **Spencer Ashby** 
 
+**Course:** 
+Cisco CCNA Security  
+
+**Semester:** 
+
+Autumn 2026  
+
+**Assignment:**
+
+Milestone 3 — Revised Casebook  
 
 
 # 1. Investigation Overview and Scope
 
-## Purpose
+# Purpose
 
 The purpose of this casebook is to show what I have learned about cybersecurity investigations through my Cisco NetAcad and Splunk activities.
 
@@ -17,7 +24,7 @@ This casebook includes two different investigations. The first one focuses on re
 
 These are training activities. They are not real-world security incidents.
 
-## Investigation 1: Frothly/Wonderland — Splunk
+# Investigation 1: Frothly/Wonderland — Splunk
 
 **Investigation Question:**
 
@@ -50,7 +57,7 @@ I will look at:
 
 I still need to verify whether the network logs show unusual activity and whether that activity could have a normal explanation.
 
-## Investigation 2: Cisco NetAcad — Network Security
+# Investigation 2: Cisco NetAcad — Network Security
 
 **Investigation Question:**
 
@@ -78,8 +85,6 @@ This investigation will stay separate from my Splunk investigation.
 
 # 2. Updated Evidence Index
 
-This table shows the evidence I plan to use for both investigations.
-
 | Evidence ID | Source | Evidence Type | What It Helps Show | Limitation |
 |---|---|---|---|---|
 | SPL-02 | Splunk simulation | IP addresses | Helps identify where network connections are coming from and going to. | An IP address does not prove an attack. |
@@ -93,7 +98,7 @@ This table shows the evidence I plan to use for both investigations.
 
 Do the network logs show any unusual activity that could indicate a cybersecurity threat?
 
-# Training Environment
+#  Environment
 
 Frothly/Wonderland.
 
@@ -103,15 +108,20 @@ Frothly/Wonderland.
 - SPL-02: IP address information.
 - SPL-03: Timestamp information.
 
-## How I Investigated
+# How it was investigated:
 
 I used Splunk as the main tool for reviewing network-log information.
 
 I would look at the following:
+
 1. Check the network logs for unusual activity.
+
 2. Look at the source and destination IP addresses.
+
 3. Review timestamps to understand when events happened.
+
 4. Compare the activity with what would normally happen on the network.
+
 5. Decide whether more investigation is needed.
 
 # What I Learned
@@ -122,13 +132,15 @@ However, not every unusual connection is dangerous.
 
 For example, an unfamiliar IP address could belong to a normal service or an approved connection. More information is needed before deciding whether it is a threat.
 
-## Conclusion
+# Conclusion
 
 This investigation helped me understand how Splunk can be used to review network activity.
 
 I learned that looking at IP addresses and timestamps can help find activity that needs more attention. However, I cannot say that an attack happened without enough evidence.
 
 More information would be needed before making a final decision.
+
+
 
 
 # 11. Reflection and AI Use
@@ -138,3 +150,5 @@ Working on this casebook helped me learn more about cybersecurity and how invest
 During my Splunk activities, I learned how network logs can help identify unusual activity. I also learned that checking IP addresses and timestamps can help an analyst understand what is happening on a network.
 
 Using AI I only asked it for questions that I had or helping me understand what needs to be done and creating a checklist as well as a guide to help me through the project. 
+
+
