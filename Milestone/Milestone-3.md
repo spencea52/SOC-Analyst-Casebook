@@ -74,8 +74,11 @@ All conclusions are limited to the evidence available. An unfamiliar IP address,
 # What Is Not Included
 
 - Trying to break into a network.
+
 - Making changes to real network systems.
+
 - Saying an attack happened without enough evidence.
+
 - Blaming a person without proof.
 
 # What I Still Need to Find Out
@@ -90,10 +93,6 @@ How do network configurations and security controls help protect a network from 
 
 #  What I Am Investigating
 
-I will review my Cisco NetAcad coursework and Packet Tracer activities to understand how network security works.
-
-I will look at:
-
 - Network devices.
 
 - Network configurations
@@ -104,7 +103,6 @@ I will look at:
 
 - Ways to check whether a network is properly protected.
 
-This investigation will stay separate from my Splunk investigation.
 
 ---
 
