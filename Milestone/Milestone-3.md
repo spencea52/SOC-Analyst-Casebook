@@ -24,7 +24,7 @@ This casebook includes two different investigations. The first one focuses on re
 
 These are training activities. They are not real-world security incidents.
 
-# Investigation 1: Frothly/Wonderland — Splunk
+# Investigation 1: Frothly/Wonderland: Splunk
 
 **Investigation Question:**
 
@@ -141,6 +141,14 @@ I learned that looking at IP addresses and timestamps can help find activity tha
 More information would be needed before making a final decision.
 
 
+# portfolio artifacts  
+
+https://github.com/spencea52/portfolio-artifacts/blob/main/Professionalism%204%20/Evidence-Based-Analyst%20Handoff.md
+
+https://github.com/spencea52/portfolio-artifacts/blob/main/Portfolio%20Artifact%201%20/Data-to-Decision.md
+
+https://github.com/spencea52/portfolio-artifacts/blob/main/Professionalism%204%20/Evidence-Based-Analyst%20Handoff.md
+
 
 # 11. Reflection and AI Use
 
@@ -149,5 +157,7 @@ Working on this casebook helped me learn more about cybersecurity and how invest
 During my Splunk activities, I learned how network logs can help identify unusual activity. I also learned that checking IP addresses and timestamps can help an analyst understand what is happening on a network.
 
 Using AI I only asked it for questions that I had or helping me understand what needs to be done and creating a checklist as well as a guide to help me through the project. 
+
+
 
 
