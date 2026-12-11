@@ -11,7 +11,7 @@ Autumn 2026
 
 **Assignment:**
 
-Milestone 3 — Revised Casebook  
+Milestone 3 
 
 
 # 1. Investigation Overview and Scope
@@ -133,8 +133,6 @@ However, not every unusual connection is dangerous.
 For example, an unfamiliar IP address could belong to a normal service or an approved connection. More information is needed before deciding whether it is a threat.
 
 
-
-
 # Conclusion
 
 This investigation helped me understand how Splunk can be used to review network activity.
@@ -151,7 +149,6 @@ Working on this casebook helped me learn more about cybersecurity and how invest
 During my Splunk activities, I learned how network logs can help identify unusual activity. I also learned that checking IP addresses and timestamps can help an analyst understand what is happening on a network.
 
 Using AI I only asked it for questions that I had or helping me understand what needs to be done and creating a checklist as well as a guide to help me through the project. 
-
 
 
 # Portfolio artifacts  
